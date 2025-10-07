@@ -1,0 +1,1 @@
+Escolha: Herança e Polimorfismo, problema simples de diferenciação de valores apenas com base no método de entrega escolhido, tendo uma lógica base para todos.

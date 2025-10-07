@@ -1,0 +1,1 @@
+Escoha: Observer, pois ele cumpre esse papel de avisar quem se inscreveu de alguma mudança.

@@ -1,0 +1,14 @@
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\bin\Debug\net9.0\Questao5.exe
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\bin\Debug\net9.0\Questao5.deps.json
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\bin\Debug\net9.0\Questao5.runtimeconfig.json
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\bin\Debug\net9.0\Questao5.dll
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\bin\Debug\net9.0\Questao5.pdb
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\obj\Debug\net9.0\Questao5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\obj\Debug\net9.0\Questao5.AssemblyInfoInputs.cache
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\obj\Debug\net9.0\Questao5.AssemblyInfo.cs
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\obj\Debug\net9.0\Questao5.csproj.CoreCompileInputs.cache
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\obj\Debug\net9.0\Questao5.dll
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\obj\Debug\net9.0\refint\Questao5.dll
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\obj\Debug\net9.0\Questao5.pdb
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\obj\Debug\net9.0\Questao5.genruntimeconfig.cache
+C:\Repositories\2025-2\DesignPatterns\Avaliacao1\Questao5\obj\Debug\net9.0\ref\Questao5.dll

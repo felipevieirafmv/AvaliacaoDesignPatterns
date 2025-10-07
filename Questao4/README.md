@@ -1,0 +1,1 @@
+Escolha: Decorator, pois permite adicionar funcionalidades ao relatório de forma flexível sem alterar o código existente, seguindo o princípio aberto/fechado.

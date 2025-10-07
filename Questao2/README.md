@@ -1,0 +1,1 @@
+Escolha: Factory Method, pois esse padrão permite criar um método de pagamento na aplicação sem a necessidade de saber como funciona a lógica de pagamento, apenas solicita uma nova.
